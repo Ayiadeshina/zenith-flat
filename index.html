@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+<title>ZenithIQ — Sharper Thinking for the Digital Age</title>
+<meta name="description" content="Expert guides on AI tools, cybersecurity, productivity, digital skills, and online learning for modern professionals."/>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=DM+Sans:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="style.css"/>
+<style>
+.hero{background:var(--ink);padding:80px 24px 0;position:relative;overflow:hidden}
+.hero-glow{position:absolute;top:-80px;left:50%;transform:translateX(-50%);width:800px;height:600px;background:radial-gradient(ellipse,rgba(0,191,166,.09) 0%,rgba(26,79,214,.07) 40%,transparent 70%);pointer-events:none}
+.hero-inner{max-width:1180px;margin:0 auto;display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center;padding-bottom:80px;position:relative}
+.hero-badge{display:inline-flex;align-items:center;gap:8px;background:rgba(0,191,166,.1);border:1px solid rgba(0,191,166,.22);border-radius:99px;padding:6px 15px;margin-bottom:20px}
+.badge-dot{width:7px;height:7px;background:var(--teal);border-radius:50%;animation:blink 2s infinite}
+@keyframes blink{0%,100%{opacity:1}50%{opacity:.3}}
+.badge-txt{font-family:var(--font-mono);font-size:.68rem;letter-spacing:.1em;text-transform:uppercase;color:var(--teal)}
+.hero h1{font-family:var(--font-head);font-size:clamp(2.1rem,4.5vw,3.2rem);font-weight:800;line-height:1.1;color:#fff;margin-bottom:18px;letter-spacing:-.02em}
+.hero h1 em{font-style:normal;background:linear-gradient(90deg,var(--teal),#7BA7FF);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+.hero-sub{font-size:1rem;color:rgba(255,255,255,.6);margin-bottom:32px;max-width:420px;line-height:1.72}
+.hero-btns{display:flex;gap:12px;flex-wrap:wrap}
+.btn-ghost-w{background:transparent;color:#fff;border:1.5px solid rgba(255,255,255,.3);padding:12px 24px;border-radius:var(--r);font-weight:600;font-size:.9rem;transition:border-color .2s;display:inline-block}
+.btn-ghost-w:hover{border-color:#fff}
+.hero-feat-card{background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.1);border-radius:14px;overflow:hidden}
+.hero-feat-card img{width:100%;height:220px;object-fit:cover;opacity:.88}
+.hfc-body{padding:20px 22px}
+.hfc-tag{font-family:var(--font-mono);font-size:.6rem;letter-spacing:.1em;text-transform:uppercase;color:var(--teal);background:rgba(0,191,166,.12);padding:3px 9px;border-radius:99px;display:inline-block;margin-bottom:10px}
+.hfc-body h2{font-family:var(--font-head);font-size:1.05rem;font-weight:700;color:#fff;line-height:1.28;margin-bottom:8px}
+.hfc-body p{font-size:.82rem;color:rgba(255,255,255,.52);margin-bottom:12px}
+.hfc-meta{font-family:var(--font-mono);font-size:.7rem;color:rgba(255,255,255,.35)}
+.hfc-body a.read-link{display:inline-block;margin-top:6px;font-size:.82rem;font-weight:700;color:var(--teal)}
+.hero-wave{display:block;width:100%;margin-bottom:-2px}
+.ticker{background:var(--pale);border-bottom:1px solid var(--rule);padding:9px 0;overflow:hidden}
+.ticker-track{display:flex;gap:60px;animation:slide 32s linear infinite;width:max-content}
+@keyframes slide{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+.t-item{display:flex;align-items:center;gap:10px;font-size:.77rem;font-weight:600;color:var(--navy);white-space:nowrap}
+.t-dot{width:5px;height:5px;background:var(--blue);border-radius:50%;flex-shrink:0}
+#articles{padding:72px 24px}
+.sec-head-row{display:flex;align-items:flex-end;justify-content:space-between;flex-wrap:wrap;gap:12px;margin-bottom:36px}
+.sec-head-row h2{font-family:var(--font-head);font-size:clamp(1.6rem,3vw,2.1rem);font-weight:800;color:var(--navy);letter-spacing:-.02em}
+.featured-row{display:grid;grid-template-columns:2fr 1fr;gap:24px;margin-bottom:24px}
+.feat-card{border:1px solid var(--rule);border-radius:14px;overflow:hidden;background:#fff;transition:box-shadow .22s,transform .22s}
+.feat-card:hover{box-shadow:0 12px 40px rgba(26,79,214,.11);transform:translateY(-3px)}
+.feat-card .card-img{height:310px}
+.feat-card .card-img img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.feat-card:hover .card-img img{transform:scale(1.04)}
+.feat-card .card-body{padding:26px 28px}
+.feat-card .card-title{font-size:1.4rem}
+.feat-card .card-excerpt{font-size:.93rem}
+.side-stack{display:flex;flex-direction:column;gap:22px}
+.side-card{border:1px solid var(--rule);border-radius:12px;overflow:hidden;background:#fff;display:flex;flex-direction:column;transition:box-shadow .2s,transform .2s}
+.side-card:hover{box-shadow:0 8px 28px rgba(26,79,214,.09);transform:translateY(-2px)}
+.side-card .card-img{height:148px}
+.side-card .card-img img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.side-card:hover .card-img img{transform:scale(1.04)}
+.side-card .card-body{padding:16px 18px}
+.side-card .card-title{font-size:.97rem}
+.side-card .card-excerpt{font-size:.82rem}
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-bottom:22px}
+.grid-2{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-bottom:22px}
+#categories-section{padding:64px 24px;background:var(--mist)}
+.cats-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:14px;margin-top:28px}
+.cat-card{background:#fff;border:1px solid var(--rule);border-radius:10px;padding:20px 14px;text-align:center;display:flex;flex-direction:column;align-items:center;gap:10px;transition:box-shadow .2s,transform .2s}
+.cat-card:hover{box-shadow:0 6px 22px rgba(26,79,214,.1);transform:translateY(-2px)}
+.cico{width:46px;height:46px;border-radius:10px;display:flex;align-items:center;justify-content:center}
+.cico svg{width:22px;height:22px;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.ci1{background:#dbeafe}.ci1 svg{stroke:#1d4ed8}
+.ci2{background:#ede9fe}.ci2 svg{stroke:#6d28d9}
+.ci3{background:#d1fae5}.ci3 svg{stroke:#059669}
+.ci4{background:#cffafe}.ci4 svg{stroke:#0891b2}
+.ci5{background:#fef3c7}.ci5 svg{stroke:#b45309}
+.ci6{background:#fce7f3}.ci6 svg{stroke:#9d174d}
+.ci7{background:#e0e7ff}.ci7 svg{stroke:#4338ca}
+.ci8{background:#dcfce7}.ci8 svg{stroke:#16a34a}
+.cat-card-name{font-family:var(--font-head);font-size:.84rem;font-weight:700;color:var(--navy)}
+.cat-card-count{font-family:var(--font-mono);font-size:.63rem;color:var(--smoke)}
+@media(max-width:900px){.featured-row{grid-template-columns:1fr}.hero-inner{grid-template-columns:1fr}.hero-feat-card{display:none}}
+@media(max-width:640px){.grid-3{grid-template-columns:1fr}.grid-2{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<nav>
+  <div class="nav-wrap">
+    <a href="index.html" class="brand">
+      <div class="brand-mark"><svg viewBox="0 0 24 24"><path d="M12 2L2 12h4v8h4v-5h4v5h4v-8h4L12 2z"/></svg></div>
+      <div class="brand-name">Zenith<span>IQ</span></div>
+    </a>
+    <input type="checkbox" id="nav-chk"/>
+    <label for="nav-chk" class="burger" aria-label="Menu"><span></span><span></span><span></span></label>
+    <ul class="nav-links">
+      <li><a href="index.html" class="active">Home</a></li>
+      <li><a href="index.html#categories-section">Categories</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li><a href="privacy.html">Privacy</a></li>
+      <li><a href="contact.html" class="nav-cta">Subscribe</a></li>
+    </ul>
+  </div>
+</nav>
+<div class="hero">
+  <div class="hero-glow"></div>
+  <div class="hero-inner">
+    <div>
+      <div class="hero-badge"><span class="badge-dot"></span><span class="badge-txt">Your Digital Intelligence Hub</span></div>
+      <h1>Sharper Thinking for the <em>Digital Age</em></h1>
+      <p class="hero-sub">Practical guides on AI, cybersecurity, productivity, and digital skills — written clearly, updated regularly, and built around what actually works.</p>
+      <div class="hero-btns">
+        <a href="#articles" class="btn-grad">Read Latest Articles</a>
+        <a href="about.html" class="btn-ghost-w">About ZenithIQ</a>
+      </div>
+    </div>
+    <div class="hero-feat-card">
+      <img src="https://images.unsplash.com/photo-1677442136019-21780ecad995?w=700&q=80" alt="AI tools interface"/>
+      <div class="hfc-body">
+        <span class="hfc-tag">Artificial Intelligence</span>
+        <h2>Best Free AI Tools for Students in 2026</h2>
+        <p>Generative AI has quietly become the most useful study companion since the search engine.</p>
+        <div class="hfc-meta">January 14, 2026 &nbsp;·&nbsp; 9 min read</div>
+        <a href="article-ai-tools-students.html" class="read-link">Read article →</a>
+      </div>
+    </div>
+  </div>
+  <svg class="hero-wave" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 60" preserveAspectRatio="none"><path fill="#ffffff" d="M0,40 C360,80 1080,0 1440,40 L1440,60 L0,60 Z"/></svg>
+</div>
+<div class="ticker">
+  <div class="ticker-track">
+    <div class="t-item"><span class="t-dot"></span>New: Best Free AI Tools for Students in 2026</div>
+    <div class="t-item"><span class="t-dot"></span>Guide: Protect Your Accounts From Online Scams</div>
+    <div class="t-item"><span class="t-dot"></span>10 Productivity Apps That Save Time Every Day</div>
+    <div class="t-item"><span class="t-dot"></span>How AI Is Changing the Way We Learn</div>
+    <div class="t-item"><span class="t-dot"></span>Remote Work Skills Employers Value Most</div>
+    <div class="t-item"><span class="t-dot"></span>Simple Personal Finance Habits That Actually Work</div>
+    <div class="t-item"><span class="t-dot"></span>New: Best Free AI Tools for Students in 2026</div>
+    <div class="t-item"><span class="t-dot"></span>Guide: Protect Your Accounts From Online Scams</div>
+    <div class="t-item"><span class="t-dot"></span>10 Productivity Apps That Save Time Every Day</div>
+    <div class="t-item"><span class="t-dot"></span>How AI Is Changing the Way We Learn</div>
+    <div class="t-item"><span class="t-dot"></span>Remote Work Skills Employers Value Most</div>
+    <div class="t-item"><span class="t-dot"></span>Simple Personal Finance Habits That Actually Work</div>
+  </div>
+</div>
+<section id="articles">
+  <div class="container">
+    <div class="sec-head-row">
+      <div><span class="eyebrow">Latest Articles</span><h2>Insights &amp; Practical Guides</h2></div>
+    </div>
+    <div class="featured-row">
+      <div class="feat-card">
+        <div class="card-img"><img src="https://images.unsplash.com/photo-1677442136019-21780ecad995?w=900&q=80" alt="AI tools"/></div>
+        <div class="card-body">
+          <span class="tag t-ai">Artificial Intelligence</span>
+          <div class="card-title"><a href="article-ai-tools-students.html">Best Free AI Tools for Students in 2026</a></div>
+          <p class="card-excerpt">Generative AI has quietly become one of the most powerful study tools available — and most of the best options cost nothing. From research assistants to writing aids, here is what is genuinely worth using.</p>
+          <a href="article-ai-tools-students.html" class="card-read-more">Read article →</a>
+          <div class="card-meta"><span>January 14, 2026</span><span>9 min read</span></div>
+        </div>
+      </div>
+      <div class="side-stack">
+        <div class="side-card">
+          <div class="card-img"><img src="https://images.unsplash.com/photo-1563986768609-322da13575f3?w=600&q=80" alt="Cybersecurity"/></div>
+          <div class="card-body">
+            <span class="tag t-cyber">Cybersecurity</span>
+            <div class="card-title"><a href="article-protect-accounts-scams.html">How to Protect Your Accounts From Common Online Scams</a></div>
+            <p class="card-excerpt">Phishing, SIM swapping, fake login pages — these practical steps will keep your accounts secure.</p>
+            <a href="article-protect-accounts-scams.html" class="card-read-more">Read article →</a>
+            <div class="card-meta"><span>December 29, 2025</span><span>8 min</span></div>
+          </div>
+        </div>
+        <div class="side-card">
+          <div class="card-img"><img src="https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?w=600&q=80" alt="Productivity apps"/></div>
+          <div class="card-body">
+            <span class="tag t-prod">Productivity</span>
+            <div class="card-title"><a href="article-productivity-apps.html">10 Productivity Apps That Save Time Every Day</a></div>
+            <p class="card-excerpt">Not every productivity app earns its place. These ten have been tested across real workflows and consistently deliver.</p>
+            <a href="article-productivity-apps.html" class="card-read-more">Read article →</a>
+            <div class="card-meta"><span>December 10, 2025</span><span>7 min</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="grid-3">
+      <div class="card">
+        <div class="card-img"><img src="https://images.unsplash.com/photo-1587093336587-eeca6cb17cf2?w=600&q=80" alt="Remote work"/></div>
+        <div class="card-body">
+          <span class="tag t-remote">Remote Work</span>
+          <div class="card-title"><a href="article-remote-work-skills.html">Remote Work Skills That Employers Value Most</a></div>
+          <p class="card-excerpt">These are the skills that genuinely separate strong remote candidates from the rest — and anyone can develop them.</p>
+          <a href="article-remote-work-skills.html" class="card-read-more">Read article →</a>
+          <div class="card-meta"><span>November 22, 2025</span><span>8 min</span></div>
+        </div>
+      </div>
+      <div class="card">
+        <div class="card-img"><img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?w=600&q=80" alt="AI education"/></div>
+        <div class="card-body">
+          <span class="tag t-ai">Artificial Intelligence</span>
+          <div class="card-title"><a href="article-ai-changing-education.html">How Artificial Intelligence Is Changing Education</a></div>
+          <p class="card-excerpt">Classrooms, tutoring, exam prep — AI is reshaping every layer of how people learn. Here is what the shift actually looks like.</p>
+          <a href="article-ai-changing-education.html" class="card-read-more">Read article →</a>
+          <div class="card-meta"><span>November 5, 2025</span><span>10 min</span></div>
+        </div>
+      </div>
+      <div class="card">
+        <div class="card-img"><img src="https://images.unsplash.com/photo-1434030216411-0b793f4b4173?w=600&q=80" alt="Online learning"/></div>
+        <div class="card-body">
+          <span class="tag t-edu">Online Learning</span>
+          <div class="card-title"><a href="article-online-learning-guide.html">Beginner's Guide to Online Learning Platforms</a></div>
+          <p class="card-excerpt">With hundreds of platforms competing for attention, choosing where to start feels overwhelming. This guide cuts through the noise.</p>
+          <a href="article-online-learning-guide.html" class="card-read-more">Read article →</a>
+          <div class="card-meta"><span>October 18, 2025</span><span>9 min</span></div>
+        </div>
+      </div>
+    </div>
+    <div class="grid-2">
+      <div class="card">
+        <div class="card-img"><img src="https://images.unsplash.com/photo-1611162617213-7d7a39e9b1d7?w=700&q=80" alt="Social media"/></div>
+        <div class="card-body">
+          <span class="tag t-social">Social Media</span>
+          <div class="card-title"><a href="article-social-media-content-tips.html">Tips for Creating Better Social Media Content</a></div>
+          <p class="card-excerpt">The accounts that grow have figured out that consistency beats volume — and quality beats both. Here is what that looks like.</p>
+          <a href="article-social-media-content-tips.html" class="card-read-more">Read article →</a>
+          <div class="card-meta"><span>September 30, 2025</span><span>7 min</span></div>
+        </div>
+      </div>
+      <div class="card">
+        <div class="card-img"><img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=700&q=80" alt="Browser extensions"/></div>
+        <div class="card-body">
+          <span class="tag t-tools">Online Tools</span>
+          <div class="card-title"><a href="article-browser-extensions.html">Useful Browser Extensions for Everyday Tasks</a></div>
+          <p class="card-excerpt">Your browser is probably doing far less than it could. These extensions handle the most common time-wasting tasks automatically.</p>
+          <a href="article-browser-extensions.html" class="card-read-more">Read article →</a>
+          <div class="card-meta"><span>September 12, 2025</span><span>6 min</span></div>
+        </div>
+      </div>
+    </div>
+    <div class="grid-2">
+      <div class="card">
+        <div class="card-img"><img src="https://images.unsplash.com/photo-1554224155-6726b3ff858f?w=700&q=80" alt="Personal finance"/></div>
+        <div class="card-body">
+          <span class="tag t-finance">Personal Finance</span>
+          <div class="card-title"><a href="article-personal-finance-habits.html">Simple Personal Finance Habits That Make a Difference</a></div>
+          <p class="card-excerpt">Good financial health comes from small, consistent habits practiced over time. These are the ones worth starting today.</p>
+          <a href="article-personal-finance-habits.html" class="card-read-more">Read article →</a>
+          <div class="card-meta"><span>August 25, 2025</span><span>8 min</span></div>
+        </div>
+      </div>
+      <div class="card">
+        <div class="card-img"><img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=700&q=80" alt="Digital skills"/></div>
+        <div class="card-body">
+          <span class="tag t-tech">Digital Skills</span>
+          <div class="card-title"><a href="article-digital-skills-career.html">How Digital Skills Can Improve Your Career Opportunities</a></div>
+          <p class="card-excerpt">Professionals who advance fastest share one trait: they are comfortable with digital tools and not afraid to learn new ones.</p>
+          <a href="article-digital-skills-career.html" class="card-read-more">Read article →</a>
+          <div class="card-meta"><span>August 8, 2025</span><span>9 min</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<div class="nl-bar">
+  <div class="container">
+    <h2>Weekly Insights, Zero Noise</h2>
+    <p>Join thousands of readers who receive our curated digest of digital guides and tool recommendations every Thursday.</p>
+    <div class="nl-form"><input type="email" placeholder="Your email address…"/><button>Subscribe Free</button></div>
+    <p class="nl-note">No spam. Unsubscribe anytime.</p>
+  </div>
+</div>
+<section id="categories-section">
+  <div class="container">
+    <span class="eyebrow">Browse by Topic</span>
+    <h2 style="font-family:var(--font-head);font-size:clamp(1.5rem,3vw,2rem);font-weight:800;color:var(--navy);letter-spacing:-.02em">Explore All Categories</h2>
+    <div class="cats-grid">
+      <div class="cat-card"><div class="cico ci1"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M4.22 4.22l2.12 2.12M17.66 17.66l2.12 2.12M2 12h3M19 12h3M4.22 19.78l2.12-2.12M17.66 6.34l2.12-2.12"/></svg></div><div class="cat-card-name">Artificial Intelligence</div><div class="cat-card-count">3 articles</div></div>
+      <div class="cat-card"><div class="cico ci2"><svg viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div><div class="cat-card-name">Cybersecurity</div><div class="cat-card-count">1 article</div></div>
+      <div class="cat-card"><div class="cico ci3"><svg viewBox="0 0 24 24"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg></div><div class="cat-card-name">Productivity</div><div class="cat-card-count">1 article</div></div>
+      <div class="cat-card"><div class="cico ci4"><svg viewBox="0 0 24 24"><rect x="5" y="2" width="14" height="20" rx="2"/><path d="M12 18h.01"/></svg></div><div class="cat-card-name">Remote Work</div><div class="cat-card-count">1 article</div></div>
+      <div class="cat-card"><div class="cico ci5"><svg viewBox="0 0 24 24"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg></div><div class="cat-card-name">Online Learning</div><div class="cat-card-count">1 article</div></div>
+      <div class="cat-card"><div class="cico ci6"><svg viewBox="0 0 24 24"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></div><div class="cat-card-name">Social Media</div><div class="cat-card-count">1 article</div></div>
+      <div class="cat-card"><div class="cico ci7"><svg viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg></div><div class="cat-card-name">Online Tools</div><div class="cat-card-count">1 article</div></div>
+      <div class="cat-card"><div class="cico ci8"><svg viewBox="0 0 24 24"><line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg></div><div class="cat-card-name">Personal Finance</div><div class="cat-card-count">1 article</div></div>
+    </div>
+  </div>
+</section>
+<footer>
+  <div class="foot-grid">
+    <div>
+      <div class="foot-brand-row"><div class="foot-logo"><svg viewBox="0 0 24 24"><path d="M12 2L2 12h4v8h4v-5h4v5h4v-8h4L12 2z"/></svg></div><div class="foot-brand-name">Zenith<span>IQ</span></div></div>
+      <p class="foot-desc">Practical guides on AI, cybersecurity, productivity, and digital skills for modern professionals and curious learners.</p>
+    </div>
+    <div class="foot-col"><h4>Content</h4><ul><li><a href="index.html">Latest Articles</a></li><li><a href="index.html#categories-section">Categories</a></li><li><a href="about.html">About Us</a></li></ul></div>
+    <div class="foot-col"><h4>Topics</h4><ul><li><a href="article-ai-tools-students.html">AI Tools</a></li><li><a href="article-productivity-apps.html">Productivity</a></li><li><a href="article-protect-accounts-scams.html">Cybersecurity</a></li><li><a href="article-remote-work-skills.html">Remote Work</a></li></ul></div>
+    <div class="foot-col"><h4>Company</h4><ul><li><a href="about.html">About</a></li><li><a href="contact.html">Contact</a></li><li><a href="privacy.html">Privacy Policy</a></li></ul></div>
+  </div>
+  <div class="foot-bottom"><span>© 2026 ZenithIQ. All rights reserved.</span><a href="privacy.html">Privacy Policy</a></div>
+</footer>
+<script src="common.js"></script>
+</body>
+</html>

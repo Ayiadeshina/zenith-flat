@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+<title>About ZenithIQ — Sharper Thinking for the Digital Age</title>
+<meta name="description" content="ZenithIQ is an independent digital publication covering AI, cybersecurity, productivity, and online learning for modern professionals."/>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=DM+Sans:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="style.css"/>
+<style>
+.about-hero{background:linear-gradient(135deg,var(--navy) 0%,#1A4FD6 100%);padding:72px 24px;text-align:center}
+.about-hero h1{font-family:var(--font-head);font-size:clamp(1.9rem,4vw,2.8rem);font-weight:800;color:#fff;margin-bottom:14px;letter-spacing:-.02em}
+.about-hero p{font-size:1.05rem;color:rgba(255,255,255,.68);max-width:520px;margin:0 auto}
+.about-section{padding:72px 24px}
+.about-2col{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center;max-width:1100px;margin:0 auto}
+.about-img-wrap{border-radius:14px;overflow:hidden;aspect-ratio:4/3;position:relative}
+.about-img-wrap img{width:100%;height:100%;object-fit:cover}
+.about-stat-badge{position:absolute;bottom:-16px;right:-16px;background:#fff;border:1px solid var(--rule);border-radius:12px;padding:16px 20px;box-shadow:0 8px 28px rgba(0,0,0,.1)}
+.about-stat-badge .num{font-family:var(--font-head);font-size:2rem;font-weight:800;color:var(--blue);line-height:1}
+.about-stat-badge .lbl{font-size:.72rem;color:var(--smoke);margin-top:3px}
+.about-text h2{font-family:var(--font-head);font-size:clamp(1.5rem,3vw,2rem);font-weight:800;color:var(--navy);margin-bottom:14px;letter-spacing:-.02em;line-height:1.2}
+.about-text p{font-size:.95rem;color:var(--steel);margin-bottom:14px;line-height:1.75}
+.about-list{list-style:none;display:flex;flex-direction:column;gap:11px;margin:20px 0 26px}
+.about-list li{display:flex;align-items:flex-start;gap:12px;font-size:.9rem;color:var(--steel)}
+.about-list li::before{content:'';width:8px;height:8px;min-width:8px;background:var(--blue);border-radius:50%;margin-top:7px;flex-shrink:0}
+.values-section{background:var(--mist);padding:72px 24px}
+.values-head{max-width:1100px;margin:0 auto 36px}
+.values-head h2{font-family:var(--font-head);font-size:clamp(1.5rem,3vw,2rem);font-weight:800;color:var(--navy);letter-spacing:-.02em}
+.values-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px;max-width:1100px;margin:0 auto}
+.val-card{background:#fff;border:1px solid var(--rule);border-radius:10px;padding:24px 20px}
+.val-icon{width:40px;height:40px;border-radius:9px;display:flex;align-items:center;justify-content:center;margin-bottom:14px}
+.val-icon svg{width:20px;height:20px;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.vi-1{background:#dbeafe}.vi-1 svg{stroke:#1d4ed8}
+.vi-2{background:#d1fae5}.vi-2 svg{stroke:#059669}
+.vi-3{background:#ede9fe}.vi-3 svg{stroke:#6d28d9}
+.vi-4{background:#fef3c7}.vi-4 svg{stroke:#b45309}
+.val-card h3{font-family:var(--font-head);font-size:.95rem;font-weight:700;color:var(--navy);margin-bottom:8px}
+.val-card p{font-size:.84rem;color:var(--steel);line-height:1.65}
+.topics-section{padding:72px 24px}
+.topics-inner{max-width:1100px;margin:0 auto}
+.topics-inner h2{font-family:var(--font-head);font-size:clamp(1.5rem,3vw,2rem);font-weight:800;color:var(--navy);margin-bottom:14px;letter-spacing:-.02em}
+.topics-inner p{font-size:.95rem;color:var(--steel);margin-bottom:32px;max-width:640px}
+.topic-tags{display:flex;flex-wrap:wrap;gap:10px}
+.topic-tag{padding:8px 18px;border-radius:99px;border:1px solid var(--rule);font-size:.84rem;font-weight:600;color:var(--steel);background:#fff;transition:all .2s}
+.topic-tag:hover{background:var(--blue);color:#fff;border-color:var(--blue)}
+@media(max-width:900px){.about-2col{grid-template-columns:1fr}.about-stat-badge{display:none}}
+</style>
+</head>
+<body>
+<nav>
+  <div class="nav-wrap">
+    <a href="index.html" class="brand">
+      <div class="brand-mark"><svg viewBox="0 0 24 24"><path d="M12 2L2 12h4v8h4v-5h4v5h4v-8h4L12 2z"/></svg></div>
+      <div class="brand-name">Zenith<span>IQ</span></div>
+    </a>
+    <input type="checkbox" id="nav-chk"/>
+    <label for="nav-chk" class="burger" aria-label="Menu"><span></span><span></span><span></span></label>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="index.html#categories-section">Categories</a></li>
+      <li><a href="about.html" class="active">About</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li><a href="privacy.html">Privacy</a></li>
+      <li><a href="contact.html" class="nav-cta">Subscribe</a></li>
+    </ul>
+  </div>
+</nav>
+
+<div class="about-hero">
+  <h1>About ZenithIQ</h1>
+  <p>An independent digital publication built around one idea: that clear, practical information helps people make better decisions in a complicated world.</p>
+</div>
+
+<div class="about-section">
+  <div class="about-2col">
+    <div class="about-img-wrap">
+      <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=900&q=85" alt="Team working on digital content"/>
+      <div class="about-stat-badge">
+        <div class="num">10+</div>
+        <div class="lbl">Articles published</div>
+      </div>
+    </div>
+    <div class="about-text">
+      <span class="eyebrow">Our Story</span>
+      <h2>Built on the Belief That Good Information Changes Things</h2>
+      <p>ZenithIQ was started because finding honest, well-researched information about digital tools and technology was harder than it should be. Most content in this space either oversimplifies to the point of uselessness or drowns readers in jargon that serves the writer more than the audience.</p>
+      <p>We set out to do something different: write about AI, cybersecurity, productivity, digital skills, and online learning in a way that is genuinely useful to people who are not already experts — while being rigorous enough that those who are would not find it a waste of time.</p>
+      <p>Every article on ZenithIQ starts with a real question that real people are trying to answer. The goal is to leave the reader better equipped to make a decision, build a skill, or understand something that matters to them.</p>
+      <ul class="about-list">
+        <li>All content is independently researched and written with a specific reader in mind</li>
+        <li>We do not accept sponsored content or allow advertisers to influence editorial decisions</li>
+        <li>Articles are reviewed and updated when the information changes in meaningful ways</li>
+        <li>We cover topics we genuinely find interesting and believe are worth your attention</li>
+      </ul>
+      <a href="index.html" class="btn-grad">Read Our Articles</a>
+    </div>
+  </div>
+</div>
+
+<div class="values-section">
+  <div class="values-head">
+    <span class="eyebrow">What We Stand For</span>
+    <h2>Editorial Values</h2>
+  </div>
+  <div class="values-grid">
+    <div class="val-card">
+      <div class="val-icon vi-1"><svg viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div>
+      <h3>Independence</h3>
+      <p>Our editorial decisions are not influenced by commercial relationships. We write about what we believe is worth covering, not what we have been paid to mention.</p>
+    </div>
+    <div class="val-card">
+      <div class="val-icon vi-2"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></div>
+      <h3>Accuracy</h3>
+      <p>We check our facts before publishing and correct errors promptly when they occur. If something we have written turns out to be wrong, we say so clearly.</p>
+    </div>
+    <div class="val-card">
+      <div class="val-icon vi-3"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 8v4M12 16h.01"/></svg></div>
+      <h3>Clarity</h3>
+      <p>We write for readers, not for search engines or to demonstrate expertise. If a sentence can be simpler without losing meaning, we make it simpler.</p>
+    </div>
+    <div class="val-card">
+      <div class="val-icon vi-4"><svg viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg></div>
+      <h3>Reader Focus</h3>
+      <p>Every article is written with a specific person in mind — someone who wants to understand something or do something better. That focus shapes every editorial decision we make.</p>
+    </div>
+  </div>
+</div>
+
+<div class="topics-section">
+  <div class="topics-inner">
+    <span class="eyebrow">What We Cover</span>
+    <h2>Our Topics</h2>
+    <p>ZenithIQ covers the areas of digital life that we think are most important for people to understand well — not everything, but the things that genuinely affect how you work, learn, and stay safe online.</p>
+    <div class="topic-tags">
+      <span class="topic-tag">Artificial Intelligence</span>
+      <span class="topic-tag">Cybersecurity</span>
+      <span class="topic-tag">Productivity</span>
+      <span class="topic-tag">Remote Work</span>
+      <span class="topic-tag">Online Learning</span>
+      <span class="topic-tag">Digital Tools</span>
+      <span class="topic-tag">Social Media</span>
+      <span class="topic-tag">Personal Finance</span>
+      <span class="topic-tag">Digital Skills</span>
+      <span class="topic-tag">Online Safety</span>
+    </div>
+  </div>
+</div>
+
+<div class="nl-bar">
+  <div class="container">
+    <h2>Stay in the Loop</h2>
+    <p>Our weekly digest goes out every Thursday — a curated selection of the most useful things we have published and found that week.</p>
+    <div class="nl-form"><input type="email" placeholder="Your email address…"/><button>Subscribe Free</button></div>
+    <p class="nl-note">No spam. Unsubscribe anytime.</p>
+  </div>
+</div>
+
+<footer>
+  <div class="foot-grid">
+    <div>
+      <div class="foot-brand-row"><div class="foot-logo"><svg viewBox="0 0 24 24"><path d="M12 2L2 12h4v8h4v-5h4v5h4v-8h4L12 2z"/></svg></div><div class="foot-brand-name">Zenith<span>IQ</span></div></div>
+      <p class="foot-desc">Practical guides on AI, cybersecurity, productivity, and digital skills for modern professionals and curious learners.</p>
+    </div>
+    <div class="foot-col"><h4>Content</h4><ul><li><a href="index.html">Latest Articles</a></li><li><a href="index.html#categories-section">Categories</a></li><li><a href="about.html">About Us</a></li></ul></div>
+    <div class="foot-col"><h4>Topics</h4><ul><li><a href="article-ai-tools-students.html">AI Tools</a></li><li><a href="article-productivity-apps.html">Productivity</a></li><li><a href="article-protect-accounts-scams.html">Cybersecurity</a></li><li><a href="article-remote-work-skills.html">Remote Work</a></li></ul></div>
+    <div class="foot-col"><h4>Company</h4><ul><li><a href="about.html">About</a></li><li><a href="contact.html">Contact</a></li><li><a href="privacy.html">Privacy Policy</a></li></ul></div>
+  </div>
+  <div class="foot-bottom"><span>© 2026 ZenithIQ. All rights reserved.</span><a href="privacy.html">Privacy Policy</a></div>
+</footer>
+<script src="common.js"></script>
+</body>
+</html>
